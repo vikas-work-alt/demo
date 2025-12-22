@@ -1,0 +1,63 @@
+Action				Result
+				
+DATA QUALITY – ALERT LIST & ACTION				
+Open Data Quality module.				Data Quality alert list loads with all alerts displayed.
+				
+View alert table on Data Quality screen.				Alert ID, Affiliate, Tag/Parameter, Reported Value, Timestamp, Status, and Action are visible.
+				
+Click Action icon for an alert row.				Action popup opens with alert details and workflow log.
+				
+Note Alert ID and Affiliate from list and open Action popup.				Popup shows the same Alert ID and Affiliate as selected row.
+				
+Click YES under “Is the action completed?”.				YES option is selected and remains selected.
+				
+Click Comments field and enter valid text.				Comment text is accepted.
+				
+Click Submit after entering valid comment.				User Confirmation popup appears.
+				
+Click NO on User Confirmation popup.				Submission is cancelled and no changes are saved.
+				
+Click YES on User Confirmation popup.				Alert is submitted successfully.
+				
+Refresh alert list and reopen the same alert.				Alert status and workflow log reflect submitted action.
+				
+				
+AUTO DELEGATE – LIST SCREEN				
+				
+Click Auto Delegate option.				Auto Delegate list screen opens.
+				
+View rules table on Auto Delegate screen				Existing rules display Affiliate, Category, Dates, Delegated To, and Status.
+				
+Click Add button.				Add Auto Delegate popup opens.
+				
+ADD AUTO DELEGATE – POPUP				
+				
+View Add Auto Delegate popup.				Affiliate, Role, Solution Type, Category, Dates, Delegated To, Submit, and Cancel are visible.
+				
+Select Affiliate, Role, Solution Type, and Category.				Selected values are displayed correctly.
+				
+Select Start Date and End Date.				Dates are populated correctly.
+				
+Search and select user in Delegated To field.				Selected user appears in field.
+				
+Click Submit with all valid values.				Auto delegate rule is created successfully.
+				
+Return to Auto Delegate list.				Newly created rule appears with Pending status.
+				
+AUTO DELEGATE – BEHAVIOR				
+				
+Trigger Data Quality alert during rule date range.				Alert is auto-assigned to delegated user.
+				
+Trigger Data Quality alert after rule end date				Alert is not auto-delegated.
+NEGATIVE TEST CASES (SHORT & DIRECT)				
+Click Submit without entering comment.				Validation error is shown
+				
+Enter spaces in Comments and click Submit.				Validation error is shown.
+				
+Click Submit without selecting required fields.				Validation errors are displayed.
+				
+Select Start Date later than End Date and submit.				Submission is blocked with error message.
+				
+Create rule with same Affiliate, Category, and date range.				System prevents duplicate rule creation
+				
+Click Cancel on Add Auto Delegate popup.				Popup closes and no rule is created.
